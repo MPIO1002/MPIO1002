@@ -55,15 +55,6 @@ Want to know more? Explore my pinned repositories 👇
 - 🌐 Portfolio: [https://hmphuc-portfolio.vercel.app/](https://hmphuc-portfolio.vercel.app/)
 ---
 
-### 🐍 Contribution Animation
-
-![Snake animation](https://raw.githubusercontent.com/MPIO1002/MPIO1002/output/github-contribution-grid-snake.svg)
-
-
-<!-- Automatically generated with https://github.com/Platane/snk -->
-
----
-
 <p align="center">
   Thanks for visiting! ⭐
 </p>
